@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Líderes - R1</title>
+
+  <!-- Bootstrap e estilos -->
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/jquery.mCustomScrollbar.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="shortcut icon" href="images/favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header class="header_section">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg custom_nav-container">
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class=""></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav">
+            <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Informações.html">Informações</a></li>
+            <li class="nav-item"><a class="nav-link" href="EquipeLider.html">Líderes</a></li>
+            <li class="nav-item"><a class="nav-link navbar-brand" href="#" style="color: white;"><span>R1</span></a></li>
+            <li class="nav-item"><a class="nav-link" href="equipe.html">Equipes</a></li>
+            <li class="nav-item"><a class="nav-link" href="pilotos.html">Pilotos</a></li>
+            <li class="nav-item"><a class="nav-link" href="fans.html">Fãs</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== SEÇÃO LÍDERES ===== -->
+  <section class="r1-team">
+    <div class="container">
+      <h2 class="title anim-fade-in">⚡ Fundadores da Liga R1 ⚡</h2>
+      <p class="subtitle anim-slide-up">
+        A Liga R1 nasceu do desejo de transformar o automobilismo urbano em um espetáculo de performance, inovação e estratégia.
+        Criada por mentes apaixonadas por velocidade e tecnologia, a R1 é mais do que uma corrida — é uma revolução nas ruas.
+      </p>
+
+      <!-- FOTO PRINCIPAL -->
+      <div class="team-photo anim-zoom-in">
+        <img src="images/imagesequipe-r1.jpg" alt="Equipe R1">
+      </div>
+
+      <!-- GRID FUNDADORES -->
+      <div class="team-grid">
+        <div class="member anim-fade-in">
+          <h3>Ana Dalbem</h3>
+          <p class="role">Co-Fundadora • Gerente de Marketing</p>
+          <p class="desc">Líder criativa e força inspiradora por trás da imagem e emoção que definem a R1.</p>
+        </div>
+
+        <div class="member anim-fade-in">
+          <h3>Maria Luiza</h3>
+          <p class="role">Co-Fundadora • Engenheira de Corrida</p>
+          <p class="desc">Responsável por traduzir tecnologia em desempenho, guiando o avanço técnico da liga.</p>
+        </div>
+
+        <div class="member anim-fade-in">
+          <h3>Eduarda Barbosa</h3>
+          <p class="role">Co-Fundadora • Diretora de Operações</p>
+          <p class="desc">Comanda a execução e garante que cada detalhe da R1 seja sinônimo de excelência.</p>
+        </div>
+
+        <div class="member anim-fade-in">
+          <h3>Ana Trujilho</h3>
+          <p class="role">Co-Fundadora • Estrategista Técnica</p>
+          <p class="desc">Transforma dados e instinto em vitórias, moldando o futuro das ruas da R1.</p>
+        </div>
+
+        <div class="member anim-fade-in">
+          <h3>Nicolas Ventura</h3>
+          <p class="role">Co-Fundador • Comunicação & Mídia</p>
+          <p class="desc">Conecta o público ao coração da R1, espalhando a adrenalina e o espírito das corridas.</p>
+        </div>
+      </div>
+
+      <!-- ESTATÍSTICAS -->
+      <div class="team-stats">
+        <div>
+          <h3>2023</h3>
+          <p>Ano de Fundação</p>
+        </div>
+        <div>
+          <h3>+35</h3>
+          <p>Corridas Realizadas</p>
+        </div>
+        <div>
+          <h3>+1M</h3>
+          <p>Fãs e Seguidores</p>
+        </div>
+      </div>
+
+      <!-- LEMA -->
+      <p class="team-quote anim-slide-up">“Nós não seguimos as regras das pistas — nós as criamos.”</p>
+    </div>
+  </section>
+
+  <style>
+    body {
+      background-color: #000;
+      overflow-x: hidden;
+    }
+
+    /* ======== SEÇÃO PRINCIPAL ======== */
+    .r1-team {
+      background: radial-gradient(circle at center, #05080d 0%, #000 80%);
+      color: #fff;
+      text-align: center;
+      padding: 90px 20px;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    .title {
+      font-size: 46px;
+      font-weight: 800;
+      color: #00a2ff;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-shadow: 0 0 25px rgba(0, 162, 255, 0.7);
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .title::after {
+      content: "";
+      display: block;
+      width: 90px;
+      height: 3px;
+      background: linear-gradient(90deg, #00a2ff, #004eff);
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    .subtitle {
+      color: #ccc;
+      max-width: 760px;
+      margin: 0 auto 60px;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* ======== IMAGEM ======== */
+    .team-photo img {
+      width: 100%;
+      max-width: 900px;
+      border-radius: 20px;
+      box-shadow: 0 0 35px rgba(0, 162, 255, 0.45);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    .team-photo img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 60px rgba(0, 162, 255, 0.8);
+    }
+
+    /* ======== FUNDADORES ======== */
+    .team-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 60px;
+    }
+
+    .member {
+      background: rgba(15, 15, 20, 0.95);
+      border: 1px solid rgba(0, 162, 255, 0.25);
+      border-radius: 16px;
+      padding: 25px 22px;
+      width: 240px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 10px rgba(0, 162, 255, 0.1);
+      backdrop-filter: blur(8px);
+    }
+
+    .member:hover {
+      transform: translateY(-8px);
+      border-color: #00a2ff;
+      box-shadow: 0 0 25px rgba(0, 162, 255, 0.5);
+    }
+
+    .member h3 {
+      color: #00a2ff;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .role {
+      color: #fff;
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .desc {
+      color: #bbb;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    /* ======== ESTATÍSTICAS ======== */
+    .team-stats {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      flex-wrap: wrap;
+      margin-top: 80px;
+    }
+
+    .team-stats div {
+      background: rgba(10, 10, 15, 0.9);
+      border: 1px solid rgba(0, 162, 255, 0.3);
+      border-radius: 12px;
+      padding: 25px 40px;
+      width: 180px;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(0, 162, 255, 0.15);
+    }
+
+    .team-stats div:hover {
+      transform: translateY(-5px);
+      border-color: #00a2ff;
+      box-shadow: 0 0 35px rgba(0, 162, 255, 0.6);
+    }
+
+    .team-stats h3 {
+      color: #00a2ff;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+
+    .team-stats p {
+      color: #ccc;
+      font-size: 14px;
+    }
+
+    /* ======== LEMA ======== */
+    .team-quote {
+      color: #00a2ff;
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 40px;
+      text-shadow: 0 0 10px rgba(0, 162, 255, 0.5);
+      font-style: italic;
+    }
+
+    /* ======== ANIMAÇÕES ======== */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .anim-fade-in { animation: fadeIn 1s ease forwards; }
+    .anim-slide-up { animation: fadeIn 1.2s ease forwards; }
+    .anim-zoom-in { animation: fadeIn 1.4s ease forwards; }
+  </style>
+
+</body>
+</html>
